@@ -1,0 +1,47 @@
+[
+  {
+    "id": "DET-01",
+    "technique": "T1110",
+    "equals": {
+      "event": "auth_failure_marker"
+    },
+    "minimum": {
+      "attempt_count": 5
+    },
+    "exclude": {
+      "source": "approved-test"
+    }
+  },
+  {
+    "id": "DET-02",
+    "technique": "T1059",
+    "equals": {
+      "event": "process_marker",
+      "process_class": "script-interpreter-marker",
+      "approved": false
+    },
+    "minimum": {},
+    "exclude": {}
+  },
+  {
+    "id": "DET-03",
+    "technique": "T1087",
+    "equals": {
+      "event": "directory_query_marker",
+      "query_class": "account-enumeration-marker",
+      "approved": false
+    },
+    "minimum": {},
+    "exclude": {}
+  },
+  {
+    "id": "DET-04",
+    "technique": "T1078",
+    "equals": {
+      "event": "auth_success",
+      "source": "unexpected-zone"
+    },
+    "minimum": {},
+    "exclude": {}
+  }
+]

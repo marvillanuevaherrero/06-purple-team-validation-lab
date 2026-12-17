@@ -1,0 +1,306 @@
+{
+  "baseline": {
+    "summary": {
+      "tp": 3,
+      "fp": 2,
+      "fn": 2,
+      "tn": 5,
+      "precision": 0.6,
+      "recall": 0.6
+    },
+    "by_technique": {
+      "T1059": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "tn": 1,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      "T1078": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "T1087": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "tn": 1,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      "T1110": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 0.5
+      }
+    },
+    "events": [
+      {
+        "id": "E01",
+        "technique": "T1110",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-01"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E02",
+        "technique": "T1110",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E03",
+        "technique": "T1110",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E04",
+        "technique": "T1110",
+        "expected": true,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "FN"
+      },
+      {
+        "id": "E05",
+        "technique": "T1059",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-02"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E06",
+        "technique": "T1059",
+        "expected": false,
+        "actual": true,
+        "matching_rules": [
+          "DET-02"
+        ],
+        "outcome": "FP"
+      },
+      {
+        "id": "E07",
+        "technique": "T1059",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E08",
+        "technique": "T1087",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-03"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E09",
+        "technique": "T1087",
+        "expected": false,
+        "actual": true,
+        "matching_rules": [
+          "DET-03"
+        ],
+        "outcome": "FP"
+      },
+      {
+        "id": "E10",
+        "technique": "T1087",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E11",
+        "technique": "T1078",
+        "expected": true,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "FN"
+      },
+      {
+        "id": "E12",
+        "technique": "T1078",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      }
+    ]
+  },
+  "tuned": {
+    "summary": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "by_technique": {
+      "T1059": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "T1078": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "T1087": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "T1110": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "events": [
+      {
+        "id": "E01",
+        "technique": "T1110",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-01"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E02",
+        "technique": "T1110",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E03",
+        "technique": "T1110",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E04",
+        "technique": "T1110",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-01"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E05",
+        "technique": "T1059",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-02"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E06",
+        "technique": "T1059",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E07",
+        "technique": "T1059",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E08",
+        "technique": "T1087",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-03"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E09",
+        "technique": "T1087",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E10",
+        "technique": "T1087",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      },
+      {
+        "id": "E11",
+        "technique": "T1078",
+        "expected": true,
+        "actual": true,
+        "matching_rules": [
+          "DET-04"
+        ],
+        "outcome": "TP"
+      },
+      {
+        "id": "E12",
+        "technique": "T1078",
+        "expected": false,
+        "actual": false,
+        "matching_rules": [],
+        "outcome": "TN"
+      }
+    ]
+  }
+}

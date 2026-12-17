@@ -1,0 +1,12 @@
+{"id":"E01","technique":"T1110","expected_alert":true,"event":"auth_failure_marker","attempt_count":8,"source":"unknown"}
+{"id":"E02","technique":"T1110","expected_alert":false,"event":"auth_failure_marker","attempt_count":6,"source":"approved-test"}
+{"id":"E03","technique":"T1110","expected_alert":false,"event":"auth_failure_marker","attempt_count":2,"source":"unknown"}
+{"id":"E04","technique":"T1110","expected_alert":true,"event":"auth_failure_marker","attempt_count":5,"source":"unknown"}
+{"id":"E05","technique":"T1059","expected_alert":true,"event":"process_marker","process_class":"script-interpreter-marker","approved":false}
+{"id":"E06","technique":"T1059","expected_alert":false,"event":"process_marker","process_class":"script-interpreter-marker","approved":true}
+{"id":"E07","technique":"T1059","expected_alert":false,"event":"process_marker","process_class":"editor","approved":false}
+{"id":"E08","technique":"T1087","expected_alert":true,"event":"directory_query_marker","query_class":"account-enumeration-marker","approved":false}
+{"id":"E09","technique":"T1087","expected_alert":false,"event":"directory_query_marker","query_class":"account-enumeration-marker","approved":true}
+{"id":"E10","technique":"T1087","expected_alert":false,"event":"directory_query_marker","query_class":"approved-inventory","approved":true}
+{"id":"E11","technique":"T1078","expected_alert":true,"event":"auth_success","source":"unexpected-zone"}
+{"id":"E12","technique":"T1078","expected_alert":false,"event":"auth_success","source":"approved-zone"}

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "DET-01",
+    "technique": "T1110",
+    "equals": {
+      "event": "auth_failure_marker"
+    },
+    "minimum": {
+      "attempt_count": 7
+    },
+    "exclude": {}
+  },
+  {
+    "id": "DET-02",
+    "technique": "T1059",
+    "equals": {
+      "event": "process_marker",
+      "process_class": "script-interpreter-marker"
+    },
+    "minimum": {},
+    "exclude": {}
+  },
+  {
+    "id": "DET-03",
+    "technique": "T1087",
+    "equals": {
+      "event": "directory_query_marker",
+      "query_class": "account-enumeration-marker"
+    },
+    "minimum": {},
+    "exclude": {}
+  }
+]
