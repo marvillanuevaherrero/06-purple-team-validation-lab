@@ -1,5 +1,7 @@
 # Purple Team Validation Lab
 
+[![Lab validation](https://github.com/marvillanuevaherrero/06-purple-team-validation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/marvillanuevaherrero/06-purple-team-validation-lab/actions/workflows/ci.yml)
+
 A detection-engineering regression harness that tests candidate detection rules against labeled synthetic telemetry, reports precision/recall and coverage gaps, and compares baseline with tuned rules.
 
 **Author:** Mar Villanueva Herrero · Cybersecurity engineering portfolio
@@ -60,9 +62,6 @@ The engine evaluates synthetic labels and a simple exact-match rule language, no
 
 The tracked sample artifacts can be regenerated using the commands above. Keep any real evidence out of public Git history. Do not publish identifying logs, credentials or customer information. The tests verify the implemented behavior, not an external environment.
 
-## Suggested GitHub topics
-
-purple-team, detection-engineering, security-monitoring, regression-testing
 
 ## License
 
